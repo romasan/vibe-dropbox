@@ -1,0 +1,29 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>File Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Верхняя часть: Drag & Drop -->
+    <div id="dropzone" class="dropzone">
+      <p>Перетащите файлы или папки сюда</p>
+      <input type="file" id="fileInput" multiple webkitdirectory directory />
+    </div>
+
+    <!-- Нижняя часть: Файловый менеджер -->
+    <div class="file-manager">
+      <div id="path-display">/</div>
+      <div id="file-list"></div>
+    </div>
+  </div>
+
+  <div id="progress-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

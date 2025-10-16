@@ -1,0 +1,97 @@
+/* public/style.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.dropzone {
+  height: 40%;
+  border: 2px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9f9f9;
+  position: relative;
+}
+
+.dropzone.dragover {
+  background: #e0f7fa;
+  border-color: #00bcd4;
+}
+
+#fileInput {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.file-manager {
+  height: 60%;
+  padding: 10px;
+  overflow-y: auto;
+  background: #fff;
+}
+
+#path-display {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.file-item {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.file-item:hover {
+  background: #f0f0f0;
+}
+
+.file-item.folder::before {
+  content: "📁";
+  margin-right: 8px;
+}
+
+.file-item.file::before {
+  content: "📄";
+  margin-right: 8px;
+}
+
+#progress-container {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  max-width: 300px;
+  z-index: 1000;
+}
+.progress-bar {
+  background: #e0e0e0;
+  height: 6px;
+  margin-top: 4px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: #4caf50;
+  width: 0%;
+  transition: width 0.2s;
+}
