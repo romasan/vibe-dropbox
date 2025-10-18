@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Dropbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Vibe Dropbox</h1>
+        
+        <!-- Верхняя часть с drag & drop -->
+        <div id="dropArea" class="drop-area">
+            <div class="drop-content">
+                <p>Перетащите файлы или папки сюда</p>
+                <p class="small">Поддерживается загрузка папок в Chrome</p>
+            </div>
+        </div>
+        
+        <!-- Прогресс загрузки -->
+        <div id="uploadProgress" class="upload-progress hidden">
+            <h3>Прогресс загрузки:</h3>
+            <div id="progressList"></div>
+        </div>
+        
+        <!-- Нижняя часть файлового менеджера -->
+        <div id="fileManager" class="file-manager">
+            <div id="breadcrumb"></div>
+            <div id="fileList"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
